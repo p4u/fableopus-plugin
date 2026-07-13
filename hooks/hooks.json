@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/FABLE_PROMPT.md\"",
+            "commandWindows": "Get-Content \"$env:CLAUDE_PLUGIN_ROOT\\FABLE_PROMPT.md\" -Raw",
+            "timeout": 5,
+            "statusMessage": "Loading fable operating manual..."
+          }
+        ]
+      }
+    ]
+  }
+}

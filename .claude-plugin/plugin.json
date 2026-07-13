@@ -1,0 +1,8 @@
+{
+  "name": "fable",
+  "version": "1.0.0",
+  "description": "Operating manual that raises reasoning discipline: verify by re-deriving, label verified/inferred/assumed, attack your own conclusion, lead with the verdict. Empirically tested and benchmarked.",
+  "author": {
+    "name": "p4u"
+  }
+}

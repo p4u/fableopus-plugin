@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "fableopus",
+  "description": "Fable operating manual — tested reasoning discipline as a skill.",
+  "owner": {
+    "name": "p4u"
+  },
+  "plugins": [
+    {
+      "name": "fable",
+      "description": "Operating manual that raises reasoning discipline: verify by re-deriving, label verified/inferred/assumed, attack your own conclusion, lead with the verdict.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
